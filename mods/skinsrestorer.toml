@@ -18,6 +18,7 @@ owners = ["cakePhone"]
 owner_ids = [82392894]
 license = "GPL-3.0-only"
 source = "https://github.com/cakePhone/SkinsRestorerHorizon"
+key = "RWQH/7QtOnKr5qdhJBhe/Xf0F86wwwJquzuHadiNTHAUqQrJUfF/9Lri"
 icon = "icons/skinsrestorer.png"
 categories = ["utility", "social"]
 tags = ["skin", "skins", "cosmetic", "appearance", "profile", "textures"]
@@ -28,4 +29,10 @@ published = "2026-11-21"
 game = "26.3"
 file = "skinsrestorer-1.0.1.hmod"
 sha256 = "88b5e18161d9b98a1c31be8f3425624c16e612dd31aa22ba3dfc7f1d9b7946cc"
+signature = """
+untrusted comment: signature from minisign secret key
+RUQH/7QtOnKr5g2EdR3gJ8/J3/u/eHYIRvJZ/Dk5/ibx8MRyZh8h4rbdOl4KpFvTNukUEh0YJjtwgOUKXzFUG3NvHfIUJVxbugk=
+trusted comment: timestamp:1796817424	file:skinsrestorer-1.0.1.hmod	hashed
+HKfoL8te5dCfNlU/jsrJIHQ3ksaj7HSs9qKkWxt8b9i+EdQI1hHjZBfOlpSoNTLuvS+amo9xhGf/QHDxoN97BA==
+"""
 changelog = "Built against Nightly 8f83e5c, the first signed SDK with the player_login_profile hook and the profiles service. Adds the cross-build uses table generated from that build's surface. Same /skin commands and login-time skin replacement."
