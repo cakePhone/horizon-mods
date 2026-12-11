@@ -29,6 +29,11 @@ published = "2026-11-21"
 game = "26.3"
 file = "skinsrestorer-1.0.1.hmod"
 sha256 = "88b5e18161d9b98a1c31be8f3425624c16e612dd31aa22ba3dfc7f1d9b7946cc"
+signature = """
+untrusted comment: SkinsRestorer 1.0.1, signed with the project key for the registry
+RURHsQhWQuIBjDhDoGROPvMf8CIKKgf9/a0vFrk7LTAd2oSUtq3949mSQa6xjzlO90vGl2scXIElDUaCh88kxcMMbzbDYusGgQY=
+trusted comment: timestamp:1796987651	file:skinsrestorer-1.0.1.hmod	hashed
+uH/YE6EEWbOh1N6w3WYEfjmy/QkjgQK4RMSnUwoIdzynf9AO2h5m+Bq2el8Rtsx6UtOuZ2U23WuNGCEH3tdrCQ=="""
 changelog = "Built against Nightly 8f83e5c, the first signed SDK with the player_login_profile hook and the profiles service. Adds the cross-build uses table generated from that build's surface. Same /skin commands and login-time skin replacement."
 
 [[versions]]
